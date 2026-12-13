@@ -1,4 +1,4 @@
-FROM n8nio/n8n:2.49.8
+FROM n8nio/n8n:2.50.9
 
 # Railway volumes mount as root — run as root to avoid permission issues
 USER root
